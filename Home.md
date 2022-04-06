@@ -33,22 +33,16 @@ node-red
 
 #### Node Settings
 
-![widget-settings](https://user-images.githubusercontent.com/43282496/159112367-83c602d5-632b-47f0-a1ab-3ce5591e8b89.png)
+![node-settings](https://user-images.githubusercontent.com/43282496/162054520-aae34540-96a0-4ba8-a865-3b3043b568e8.png)
 
 #### Widget Display
 
-![widget-display](https://user-images.githubusercontent.com/43282496/159112338-5bddcab9-baf8-430f-90e5-9b3fe030bb83.png)
+![widget-display](https://user-images.githubusercontent.com/43282496/162054946-4c9382af-7284-464d-ae74-e7462e8a7252.png)
 
 #### Description
 
-* No. `1` : Title - Thermometer's title
-* No. `2` : Top Area Color - Thermometer's mercury color at top area
-* No. `3` : Middle Area Color - Thermometer's mercury color at middle area
-* No. `4` : Bottom Area Color - Thermometer's mercury color at bottom area
-* No. `5` : Min. Temperature - Mininum temperature of thermometer for display
-* No. `6` : Max. Temperature - Maxinum temperature of thermometer for display
-* No. `7` : Unit - Unit for display, includes °C and °F
-* No. `8` : Scale - Thermometer size for display, includes 'normal' and 'small'
+* No. `1` : Title - Bulb's title
+* No. `2` : Color - Bulb color
 
 ### API Input
 Using `msg` object.
