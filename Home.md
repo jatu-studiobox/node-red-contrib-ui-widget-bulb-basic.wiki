@@ -29,7 +29,7 @@ node-red
 
 #### Add UI Widget Thermometer Node
 
-![usage-add-node](https://user-images.githubusercontent.com/43282496/161103933-751d9e48-ce4c-49b1-b8c5-1f782d6157a5.png)
+![usage-add-node](https://user-images.githubusercontent.com/43282496/162050517-682e6bd9-f017-447c-b702-8b42c3eb1165.png)
 
 #### Node Settings
 
