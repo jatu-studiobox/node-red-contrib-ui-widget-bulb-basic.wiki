@@ -27,7 +27,7 @@ node-red
 
 ### Usage
 
-#### Add UI Widget Thermometer Node
+#### Add UI Widget Bulb Basic Node
 
 ![usage-add-node](https://user-images.githubusercontent.com/43282496/162050517-682e6bd9-f017-447c-b702-8b42c3eb1165.png)
 
