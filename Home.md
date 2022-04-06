@@ -43,7 +43,7 @@ node-red
 
 * No. `1` : Title - Bulb's title
 * No. `2` : Color - Bulb color
-  * <span style="border: 1px solid #000; display: inline-block; width: 18px; height: 18px; background-color: #ffffff;">&nbsp;</span> Daylight
+  * Daylight <span style="border: 1px solid #000; display: inline-block; width: 18px; height: 18px; background-color: #ffffff;">&nbsp;</span>
 
 ### API Input
 Using `msg` object.
