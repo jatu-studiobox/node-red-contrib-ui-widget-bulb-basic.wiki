@@ -1,2 +1,5 @@
+**Version 0.3.0**
+* Update switching tab recognize last status, while waiting new payload light status.
+
 **Version 0.2.0**
 * Release on NPM.
