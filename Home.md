@@ -34,6 +34,7 @@ node-red
 #### Node Settings
 
 ![node-settings](https://user-images.githubusercontent.com/43282496/162054520-aae34540-96a0-4ba8-a865-3b3043b568e8.png)
+![scale](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-bulb-basic/assets/43282496/1b2ec449-149a-4279-84d0-1c899f61ac31)
 
 #### Widget Display
 
@@ -45,6 +46,16 @@ node-red
 * No. `2` : Color - Bulb color
   
 ![bulb-color](https://user-images.githubusercontent.com/43282496/162061625-3d59c67f-cf23-4abe-84e5-a2418b32453c.png)
+
+* No. `3` : Scale - Bulb scale 
+
+Normal size - display area fixed height 200px
+
+![normal size](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-bulb-basic/assets/43282496/e9de254d-2dcf-4e5f-8545-52484e1a95e0)
+
+Small size - display area fixed height 100px
+
+![small size](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-bulb-basic/assets/43282496/add91812-294d-45f9-afae-d88cdf31185c)
 
 ### API Input
 Using `msg` object.
